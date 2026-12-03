@@ -1,0 +1,36 @@
+﻿hlgt_code,hlgt_term,soc_code,soc_term,result,reason,group_count,priority,screening_scope,meddra_version,category,category_zh,multi_group_count,single_group_count
+10005944,Bone and joint therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,20,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,75,447
+10006295,Breast therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,0,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,16,53
+10007593,Cardiac therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,10,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,20,176
+10014705,Endocrine gland therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,3,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,1,61
+10015957,Eye therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,23,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,17,204
+10017998,Gastrointestinal therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,18,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,46,362
+10025309,Haematological and lymphoid tissue therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,21,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,9,94
+10019190,Head and neck therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,66,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,94,412
+10019818,Hepatobiliary therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,9,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,29,109
+10025506,Male genital tract therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,4,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,13,80
+10009720,"Nervous system, skull and spine therapeutic procedures",10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,4,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,31,171
+10029903,Obstetric and gynaecological therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,10,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,41,258
+10052863,Psychiatric therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,0,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,1,9
+10038365,Renal and urinary tract therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,23,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,22,160
+10038737,Respiratory tract therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,21,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,23,127
+10040795,Skin and subcutaneous tissue therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,13,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,22,127
+10041297,Soft tissue therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,1,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,2,47
+10043413,Therapeutic procedures and supportive care NEC,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,143,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,164,663
+10003184,Vascular therapeutic procedures,10042613,Surgical and medical procedures,医疗操作,属于外科或医疗治疗操作而非药物不良反应本身，不在药源性反应预测范围内。,33,exclude,red_soc_hlgt,25.0,surgical_medical_procedures,外科及医疗操作,56,308
+10001474,Age related factors,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,5,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,4,40
+10014136,Economic and housing issues,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,1,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,7,54
+10014931,Environmental issues,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,0,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,0,0
+10016214,Family issues,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,2,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,4,51
+10018057,Gender related factors,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,2,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,0,8
+10024136,Legal issues,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,0,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,16,76
+10024450,Lifestyle issues,10041244,Social circumstances,社会环境因素,属于社会、生活、年龄或环境背景因素而非药物不良反应本身。,15,exclude,red_soc_hlgt,25.0,social_circumstances,社会环境及生活背景因素,52,158
+10069782,Device issues,10077536,Product issues,器械问题,描述医疗器械本身的物理、功能或质量问题，而非患者药源性生理反应。,11,exclude,red_soc_hlgt,25.0,06_device_mechanical,器械物理及功能问题,325,858
+10077537,"Product quality, supply, distribution, manufacturing and quality system issues",10077536,Product issues,产品质量与供应问题,描述药品本身的质量、供应、包装或制造问题，而非患者药源性生理反应。,0,exclude,red_soc_hlgt,25.0,03_product_quality,产品质量、物理属性及供应问题,5,29
+10071947,"Exposures, chemical injuries and poisoning",10022117,"Injury, poisoning and procedural complications",外部暴露与中毒,记录外部暴露、化学损伤或外源中毒，不属于常规药源性不良反应预测范围。,40,exclude,red_soc_hlgt,25.0,05_external_exposure,外部暴露、化学损伤及外源中毒,244,738
+10022119,Injuries by physical agents,10022117,"Injury, poisoning and procedural complications",物理外伤,记录物理因素导致的外部损伤，不属于药源性不良反应本身。,263,exclude,red_soc_hlgt,25.0,10_trauma_or_physical_exposure,外伤、骨折及物理环境相关结局,467,1222
+10022114,Injuries NEC,10022117,"Injury, poisoning and procedural complications",外伤与意外损伤,记录各类外部创伤或意外损伤，不属于药源性不良反应本身。,3383,exclude,red_soc_hlgt,25.0,10_trauma_or_physical_exposure,外伤、骨折及物理环境相关结局,2473,6846
+10079145,Medication errors and other product use errors and issues,10022117,"Injury, poisoning and procedural complications",用药差错,记录处方、调剂、给药或产品使用过程中的差错问题。,1,exclude,red_soc_hlgt,25.0,02_medication_error,处方、配药、给药及处理差错,274,595
+10079156,Off label uses and intentional product misuses/use issues,10022117,"Injury, poisoning and procedural complications",超说明书与不当使用,记录超说明书使用或故意不当用药情形，不属于常规药源性不良反应。,0,exclude,red_soc_hlgt,25.0,04_misuse_abuse,滥用及不当使用,1,10
+10079159,Overdoses and underdoses NEC,10022117,"Injury, poisoning and procedural complications",过量与低剂量,记录药物过量或剂量不足等剂量偏离事件，临床结局应另行评估。,0,exclude,red_soc_hlgt,25.0,01_dose_departure,过量、低剂量及剂量偏离,219,708
+10069888,Procedural related injuries and complications NEC,10022117,"Injury, poisoning and procedural complications",操作相关损伤及并发症,记录手术或医疗操作引发的损伤及并发症，非药物直接药理反应。,1327,exclude,red_soc_hlgt,25.0,09_procedural_or_other_treatment,操作、手术、移植及其他治疗相关结局,1370,3390

@@ -7,11 +7,11 @@ CT-ADE-X extends the original CT-ADE benchmark in four ways:
 
 (1) Whereas CT-ADE focuses on single-drug interventions, CT-ADE-X additionally incorporates clinical trial arms involving multiple drugs ($n>1$), supporting ADE prediction for both individual drugs and drug combinations.
 
-(2) Second, we refine the dataset by excluding predefined MedDRA preferred terms outside the intended scope of drug-reaction prediction, including selected terms related to medication-use issues, device problems, and external exposures.
+(2) Second, we refine the dataset by excluding 35 predefined MedDRA High Level Group Terms (HLGTs) across four System Organ Classes outside the intended scope of drug-reaction prediction, covering surgical and medical procedures, social circumstances, product issues, and selected non-drug injuries and medication-use errors.
 
 (3) Third, inspired by the EMA’s [*Screening for adverse reactions in EudraVigilance*](https://www.ema.europa.eu/en/documents/other/screening-adverse-reactions-eudravigilance_en.pdf), we adapt reporting odds ratio (ROR) analysis to clinical trial groups and combine it with the existing Wilson criterion. Positive labels require a Wilson lower bound of at least 1%, an ROR greater than 2, a 95% ROR confidence interval lower bound greater than 1, and at least five reporting groups, thereby incorporating evidence of disproportionate reporting relative to other drug regimens.
 
-(4) Finally, we introduce **CT-ADE-CS (Candidate Combination-Specific Adverse Drug Events)**, a subset retaining positive combination–ADE pairs for which no nonempty proper drug subset exhibits the same positive signal in the available data, supporting investigation of potentially combination-specific safety signals.
+(4) Finally, we introduce **CT-ADE-CS (Candidate Combination-Specific Adverse Drug Events)**, a subset retaining positive multi-drug ADE records for which no nonempty proper drug subset exhibits the same positive signal in the available data, supporting investigation of potentially combination-specific safety signals.
 
 ------
 
@@ -31,7 +31,7 @@ CT-ADE-X extends the original CT-ADE benchmark in four ways:
 
 ### ADE Term Exclusion
 
-To focus the benchmark on drug-reaction prediction, we exclude records mapped to 81 predefined MedDRA preferred terms (PTs) outside the intended study scope. These terms cover overdose, underdose and dosing errors; prescribing and administration errors; substance abuse and selected alcohol-related conditions; product quality and use issues; device and vascular-access malfunctions; selected procedure-related failures; and external exposures, poisoning, accidents and injuries. ADE records matching any excluded PT code are removed, while other event records and the drug composition of the same treatment group are preserved.
+To focus the benchmark on drug-reaction prediction, we exclude records mapped to 35 predefined MedDRA High Level Group Terms (HLGTs) outside the intended study scope (`data/excluded_term/hlgt_excluded.csv`). Specifically, these terms span four System Organ Classes (SOCs): all HLGTs under *Surgical and medical procedures* (19 HLGTs), *Social circumstances* (7 HLGTs), and *Product issues* (2 HLGTs, covering device and product quality/supply issues), together with 7 of the 9 HLGTs under *Injury, poisoning and procedural complications* (covering medication errors, off-label use and intentional misuse, overdoses and underdoses, chemical exposures and poisoning, physical and unspecified injuries, and procedural complications, while retaining *Administration site reactions* and *Bone and joint injuries*). All positive and negative (including zero-affected) ADE records matching any excluded HLGT code are removed, while remaining event records and the drug composition of the same treatment group are preserved.
 
 ------
 
@@ -62,11 +62,11 @@ If any cell is zero, we add 0.5 to all four cells for the ROR and confidence int
 
 ### CT-ADE-CS (Candidate Combination-Specific Adverse Drug Events)
 
-We derive CT-ADE-CS by identifying positive combination–ADE pairs for which no smaller drug subset exhibits the same positive signal in the available data. For each multi-drug regimen, we examine all observed nonempty proper subsets, including individual drugs and smaller combinations, across trials and both serious and other adverse events. A combination–ADE pair is excluded if any subset meets the same joint Wilson and ROR positivity criteria for that ADE. The retained pairs constitute candidate combination-specific safety signals for further investigation; their retention does not establish causal drug interactions, particularly when subset evidence is incomplete.
+We derive CT-ADE-CS by identifying positive multi-drug ADE records for which no smaller drug subset exhibits the same positive signal in the available data. For each multi-drug regimen, we examine all observed nonempty proper subsets, including individual drugs and smaller combinations, across trials and both serious and other adverse events. An ADE under a multi-drug regimen is excluded if any subset meets the same joint Wilson and ROR positivity criteria for that ADE. The retained records constitute candidate combination-specific safety signals for further investigation; their retention does not establish causal drug interactions, particularly when subset evidence is incomplete.
 
-| Number of drugs | Retained combination–ADE pairs | Retained rows |
-| --------------- | ------------------------------ | ------------- |
-| 2               | 574                            | 1,883         |
-| 3               | 8                              | 25            |
-| 4               | 1                              | 1             |
-| **Total**       | **583**                        | **1,909**     |
+| Number of drugs | Retained combinations | Retained rows |
+| --------------- | --------------------- | ------------- |
+| 2               | 74                    | 1,850         |
+| 3               | 3                     | 25            |
+| 4               | 1                     | 1             |
+| **Total**       | **78**                | **1,876**     |

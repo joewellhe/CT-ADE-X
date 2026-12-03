@@ -5,6 +5,7 @@ analysis/**/
 # Keep the repository's empty data-directory placeholders
 !data/**/
 !data/**/empty.null
+!data/excluded_term/hlgt_excluded.csv
 
 *.sh
 *.log
